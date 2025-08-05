@@ -1,0 +1,19 @@
+{
+  "name": "quattro-station",
+  "version": "1.0.0",
+  "description": "A discord bot for scheduling TV like cable.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sinbadthepoet/QuattroStation.git"
+  },
+  "author": "sinbadthepoet",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sinbadthepoet/QuattroStation/issues"
+  },
+  "homepage": "https://github.com/sinbadthepoet/QuattroStation#readme"
+}
